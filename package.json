@@ -1,0 +1,21 @@
+{
+  "name": "bigdata-exp4-d-frontend",
+  "version": "1.0.0",
+  "description": "GDS 大数据实验 D 模块 - 前端可视化与实验报告",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "element-plus": "^2.4.2",
+    "echarts": "^5.4.3",
+    "axios": "^1.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.4",
+    "vite": "^4.4.9"
+  }
+}
